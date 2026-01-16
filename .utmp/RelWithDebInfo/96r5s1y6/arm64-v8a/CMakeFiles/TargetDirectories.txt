@@ -1,0 +1,5 @@
+D:/LapTrinhGame/Template3D/.utmp/RelWithDebInfo/96r5s1y6/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/LapTrinhGame/Template3D/.utmp/RelWithDebInfo/96r5s1y6/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/LapTrinhGame/Template3D/.utmp/RelWithDebInfo/96r5s1y6/arm64-v8a/GameActivity/CMakeFiles/game.dir
+D:/LapTrinhGame/Template3D/.utmp/RelWithDebInfo/96r5s1y6/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+D:/LapTrinhGame/Template3D/.utmp/RelWithDebInfo/96r5s1y6/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
